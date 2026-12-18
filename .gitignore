@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets
+dataset/
+data/
+distributed_data/
+FashionMNIST/
+*.pt
+*.pth
+*.ckpt
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and temporary files
+.vscode/
+.idea/
+.cache/
+.DS_Store
+*:Zone.Identifier
+
+# Build files
+build/
+dist/
